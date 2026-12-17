@@ -14,7 +14,7 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageIcon>icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <RepositoryUrl>https://github.com/HibrahimBoz/VirtualADGV</RepositoryUrl>
+    <RepositoryUrl>https://github.com/saka-yazilim/VirtualADGV</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageReleaseNotes>2.0.0: UI-independent core extracted from VirtualADGV.WPF; existing data namespaces and behavior preserved.</PackageReleaseNotes>

@@ -12,7 +12,7 @@
 ### Download
 
 * **[NuGet (VirtualADGV)](https://www.nuget.org/packages/VirtualADGV)**
-* **[GitHub Repository](https://github.com/HibrahimBoz/VirtualADGV)**
+* **[GitHub Repository](https://github.com/saka-yazilim/VirtualADGV)**
 
 ### 2.0: virtual sources, minimap, crosshair, Ctrl+F
 
@@ -47,7 +47,7 @@ grid.ScrollToOrdinal(2_999_999_000);             // 64-bit ordinals (windowed ab
 ### İndir
 
 * **[NuGet (VirtualADGV)](https://www.nuget.org/packages/VirtualADGV)**
-* **[GitHub Deposu](https://github.com/HibrahimBoz/VirtualADGV)**
+* **[GitHub Deposu](https://github.com/saka-yazilim/VirtualADGV)**
 
 ### 2.0: sanal kaynak, mini harita, çapraz vurgu, Ctrl+F
 
